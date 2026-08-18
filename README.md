@@ -18,6 +18,26 @@ Then open the URL Vite prints (usually http://localhost:5173). Demo login: `ariv
 
 The real iPhone app remains `XCreditUnion.xcodeproj` on a Mac.
 
+## Android (Windows / Samsung)
+
+Native Jetpack Compose clone in `android/`. Same demo member and flows as iOS/web. Not a Play Store app.
+
+1. Install [Android Studio](https://developer.android.com/studio).
+2. **File → Open** → select the `android` folder (not the repo root).
+3. Wait for Gradle sync. If asked, use the included Gradle wrapper (8.9).
+4. **Device Manager → Create Device** — a Pixel phone is fine. Samsung skins are optional.
+5. Run the `app` configuration.
+6. Sign in `arivera` / `Demo-2026`. MFA code is shown on screen. Then set a 6-digit PIN.
+
+USB Samsung: enable **Developer options** and **USB debugging**, connect the phone, accept the RSA prompt, then Run. Fingerprint/face uses Android `BiometricPrompt`. On the emulator, enroll a fingerprint under **Extended controls → Fingerprint**.
+
+Unit tests (money parsing + transfer validation):
+
+```
+cd android
+.\gradlew.bat test
+```
+
 
 
 This project must be built with Xcode on macOS (iOS Simulator or a physical iPhone). Windows cannot compile an iOS app.
@@ -45,3 +65,5 @@ Then set a 6-digit PIN. Face ID can be enabled on a device or via Simulator **Fe
 ## Tests
 
 In Xcode: **Product → Test**. Coverage is money parsing, transfer validation, PIN hashing, and session timeout rules.
+
+Android (same money and transfer rules): from `android/`, run `.\gradlew.bat test`.

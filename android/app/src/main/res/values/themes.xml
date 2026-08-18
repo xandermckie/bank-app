@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.XCU" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#001A41</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#F4F6F9</item>
+    </style>
+</resources>
