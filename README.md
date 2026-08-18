@@ -4,7 +4,21 @@ iOS SwiftUI prototype of a first-responder credit union app. **Not a real financ
 
 Branding is original (X Credit Union). It follows the information architecture of a typical Access Softek–style CU app without copying logos or vendor marks.
 
-## Open on a Mac
+## Web preview (Windows)
+
+There is no iOS Simulator on Windows. Open a browser preview of the same flows:
+
+```
+cd web
+npm install
+npm run dev
+```
+
+Then open the URL Vite prints (usually http://localhost:5173). Demo login: `arivera` / `Demo-2026`.
+
+The real iPhone app remains `XCreditUnion.xcodeproj` on a Mac.
+
+
 
 This project must be built with Xcode on macOS (iOS Simulator or a physical iPhone). Windows cannot compile an iOS app.
 
