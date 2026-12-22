@@ -4,9 +4,28 @@ iOS SwiftUI prototype of a first-responder credit union app. **Not a real financ
 
 Branding is original (X Credit Union). It follows the information architecture of a typical Access Softek–style CU app without copying logos or vendor marks.
 
-## Web preview (Windows)
+<p align="center">
+  <img src="docs/media/demo.gif" alt="Signing in, passing MFA, and making a transfer in the web preview" width="300">
+</p>
 
-There is no iOS Simulator on Windows. Open a browser preview of the same flows:
+One design, built three times: **SwiftUI** for iPhone, **Jetpack Compose** for Android, and a **React + TypeScript** preview that runs in any browser. The images here are the web preview.
+
+| Sign in | Accounts | Transfer | Menu |
+| --- | --- | --- | --- |
+| ![Sign in](docs/media/login.png) | ![Accounts](docs/media/accounts.png) | ![Transfer](docs/media/transfer.png) | ![Menu](docs/media/menu.png) |
+
+What is in it:
+
+- Password sign-in, a one-time code step, an app PIN, and Face ID or fingerprint unlock
+- Transfers between accounts, to a loan, to an outside bank, or to another member
+- Mobile check deposit flow with limits
+- Unit tests for money parsing and transfer rules on both iOS and Android
+
+**Fastest way to see it:** the web preview below. It takes about a minute.
+
+## Web preview (any OS)
+
+There is no iOS Simulator on Windows, so there is a browser preview of the same flows:
 
 ```
 cd web
@@ -39,8 +58,9 @@ cd android
 ```
 
 
+## iOS (Mac)
 
-This project must be built with Xcode on macOS (iOS Simulator or a physical iPhone). Windows cannot compile an iOS app.
+The iPhone app must be built with Xcode on macOS (iOS Simulator or a physical iPhone). Windows cannot compile an iOS app.
 
 1. Copy this folder to a Mac if needed.
 2. Open `XCreditUnion.xcodeproj` in Xcode 15 or newer.
